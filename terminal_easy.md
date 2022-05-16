@@ -21,7 +21,7 @@ You can also do other things on the text. For example, underline it, reverse its
 This is done with the `text` dictionary.
 For example,
 ```py
-print(f'{text["bold"]This is bold.{reset}{text["underline"]This is underlined.{reset}')
+print(f'{text["bold"]This is bold.{reset}{text["underline"]}This is underlined.{reset}')
 ```
 `"reverse"` works similarly.
 
