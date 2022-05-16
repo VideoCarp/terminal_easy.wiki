@@ -75,7 +75,7 @@ and what function updates the progress?
 `suffix: str`: what should be displayed after the progression number? For example, if given '%', you'll see *x*%.  
 `afterwards: str`: what should be shown after the progression has been shown?  
 Please note that only `task` is a required argument. The default values are:  
-```
+```py
 loadmessage='Loading..\n'
 suffix='%'
 afterwards='\n'
