@@ -14,7 +14,7 @@ Importantly, there is `reset`. This is in `terminal_easy` and it can be used as 
 For example,
 ```py
 print(f'{colours["green"}This is in green!{reset}This is default.')
-print(f'{background["blue"]{colours["yellow"]This is yellow on top of blue!{reset}And this is default.')
+print(f'{background["blue"]{colours["yellow"]}This is yellow on top of blue!{reset}And this is default.')
 ```
 You can look at the file `dicts.py`. It's made as readable as possible.
 You can also do other things on the text. For example, underline it, reverse its colours or make it bold.
