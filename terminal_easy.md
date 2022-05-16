@@ -1,4 +1,7 @@
 Welcome to the terminal_easy wiki!
+
+https://user-images.githubusercontent.com/66365570/168571710-ccc61b38-1100-4062-8b37-0e8c9325ccca.mp4
+
 # Basics
 After installing properly (instructions are in README.md), use `import terminal_easy` to import the package.
 Now, you have successfully imported the library.
@@ -53,9 +56,9 @@ Use this to update progress, when working with `progress`.
     For example,  
     ```py
     async def main():
-    for _ in range(100):
-        update_progress()
-        await async_sleep(0.01)
+        for _ in range(100):
+            update_progress()
+            await async_sleep(0.01)
     ```
     The `by` parameter can be read as 'by how much is this progressing?'  
 
@@ -68,6 +71,7 @@ Use this to create a progress tracker for your users.
     `afterwards: str`: what should be shown after the progression has been shown?  
   
     Please note that only `task` is a required argument. The default values are:  
+
     ```
     loadmessage='Loading..\n'
     suffix='%'
