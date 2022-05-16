@@ -29,20 +29,15 @@ terminal_easy makes available a `reset` variable. This holds the ANSI sequence t
 
 ## Functions
 terminal_easy has many functions.  
-```py
-clear(system: bool=False) -> None | Exception
-```
+### `clear(system: bool=False) -> None | Exception`
 Clears the terminal.  
     `system: bool` whether or not to clear the terminal using shell commands `cls` or `clear`.  
     Returns `None` if clearing has been successful. Otherwise, an exception is returned.  
 
-```py
-write(text: str)
-```
+### `write(text: str)`
 `print`s a string without a newline. Behaviour more predictable than `stdout.write`  
-```py
-emptyln(line: str)
-```
+
+### `emptyln(line: str)`
 Empties the current line, given its contents.  
     For example,  
     ```py
@@ -53,9 +48,7 @@ Empties the current line, given its contents.
     emptyln(msg) # The string has been deleted. No output.
     ```
 
-```py
-update_progress(by: int=1)
-```
+### `update_progress(by: int=1)`
 Use this to update progress, when working with `progress`.  
     For example,  
     ```py
@@ -66,9 +59,7 @@ Use this to update progress, when working with `progress`.
     ```
     The `by` parameter can be read as 'by how much is this progressing?'  
 
-```py
-progress(task: async_function, loadmessage: str, suffix: str, afterwards: str)
-```
+### `progress(task: async_function, loadmessage: str, suffix: str, afterwards: str)`
 Use this to create a progress tracker for your users.  
     `task: async_function`: what function does the task you want to track the progression of,
     and what function updates the progress?  
