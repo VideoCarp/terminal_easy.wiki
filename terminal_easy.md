@@ -1,6 +1,6 @@
 Welcome to the terminal_easy wiki!
 
-https://user-images.githubusercontent.com/66365570/168571710-ccc61b38-1100-4062-8b37-0e8c9325ccca.mp4
+![See use](https://user-images.githubusercontent.com/66365570/168571710-ccc61b38-1100-4062-8b37-0e8c9325ccca.mp4)
 
 # Basics
 After installing properly (instructions are in README.md), use `import terminal_easy` to import the package.
